@@ -1,10 +1,12 @@
 # Ruby concepts
 
-- Module vs Clases
+- Module vs Classes
 - Iterator usage cases
-- Duck typing
-- Missing method
-- Proc vs Lambda
+- Common practices
+ - Method Missing
+ - Duck Typing
+ - Proc vs Lambda
+ - String vs Symbols
 - Scoping
 
 ## Module vs Classes
@@ -21,7 +23,8 @@ people = [{:name => "John", :age => 20}, {:name => "Williams", :age => 19}, {:na
 ```
 I want to return an array of people with distinct name, regardless the age they have.
 
-## Proc vs Lambda
+## Common practices
+### Proc vs Lambda
 
 - Given this code
 ```ruby
@@ -36,6 +39,10 @@ pro.call
 
 - Could you mention, at least, one difference among them?
 
-## Missing method
+### Missing method
 
-- Can you indicated pros and cons to this practice?
+- Can you indicate pros and cons to this practice?
+
+### String vs Symbols
+
+- Which one has better performance? Why?
