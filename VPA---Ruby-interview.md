@@ -35,3 +35,7 @@ pro.call
 ```
 
 - Could you mention, at least, one difference among them?
+
+## Missing method
+
+- Can you indicated pros and cons to this practice?
